@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraveCart | Food Discovery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">🍴 CraveCart</div>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#restaurants">Restaurants</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <a href="#restaurants" class="header-btn">Explore Food</a>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">GOOD FOOD, GOOD MOOD</span>
+            <h1>Discover food that makes you happy.</h1>
+            <p>
+                Explore amazing restaurants, discover new flavours
+                and find your next favourite meal.
+            </p>
+            <a href="#restaurants" class="primary-btn">
+                Explore Restaurants →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900"
+                alt="Delicious pizza">
+        </div>
+    </section>
+
+    <section class="categories" id="categories">
+        <h2>Explore Categories</h2>
+        <p class="section-description">What are you craving today?</p>
+
+        <div class="category-list">
+            <button class="category active" data-category="all">🍽️ All</button>
+            <button class="category" data-category="pizza">🍕 Pizza</button>
+            <button class="category" data-category="burger">🍔 Burgers</button>
+            <button class="category" data-category="indian">🍛 Indian</button>
+            <button class="category" data-category="dessert">🍰 Desserts</button>
+            <button class="category" data-category="chinese">🥡 Chinese</button>
+        </div>
+    </section>
+
+    <section class="restaurants" id="restaurants">
+        <div class="section-heading">
+            <div>
+                <h2>Popular Restaurants</h2>
+                <p class="section-description">
+                    Handpicked places for your next meal.
+                </p>
+            </div>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search restaurants..."
+                aria-label="Search restaurants">
+        </div>
+
+        <div class="restaurant-grid" id="restaurantGrid">
+
+            <article class="restaurant-card" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700"
+                     alt="Fresh pizza">
+                <div class="card-content">
+                    <span class="food-type">PIZZA</span>
+                    <h3>Italian Pizza House</h3>
+                    <p>Authentic Italian pizza and pasta.</p>
+                    <div class="card-info">
+                        <span>⭐ 4.8</span>
+                        <span>25-30 min</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-card" data-category="burger">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                     alt="Juicy burger">
+                <div class="card-content">
+                    <span class="food-type">BURGERS</span>
+                    <h3>Burger Boulevard</h3>
+                    <p>Juicy burgers with crispy fries.</p>
+                    <div class="card-info">
+                        <span>⭐ 4.6</span>
+                        <span>20-25 min</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-card" data-category="indian">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=700"
+                     alt="Indian curry">
+                <div class="card-content">
+                    <span class="food-type">INDIAN</span>
+                    <h3>Spice Garden</h3>
+                    <p>Traditional Indian meals and biryani.</p>
+                    <div class="card-info">
+                        <span>⭐ 4.9</span>
+                        <span>30-35 min</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700"
+                     alt="Ice cream dessert">
+                <div class="card-content">
+                    <span class="food-type">DESSERTS</span>
+                    <h3>Sweet Treat Studio</h3>
+                    <p>Delicious cakes and frozen desserts.</p>
+                    <div class="card-info">
+                        <span>⭐ 4.7</span>
+                        <span>15-20 min</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-card" data-category="chinese">
+                <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=700"
+                     alt="Chinese food">
+                <div class="card-content">
+                    <span class="food-type">CHINESE</span>
+                    <h3>Dragon Wok</h3>
+                    <p>Fresh noodles and Chinese specialities.</p>
+                    <div class="card-info">
+                        <span>⭐ 4.5</span>
+                        <span>25-30 min</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="restaurant-card" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=700"
+                     alt="Cheese pizza">
+                <div class="card-content">
+                    <span class="food-type">PIZZA</span>
+                    <h3>Cheese Crust Corner</h3>
+                    <p>Cheesy pizzas with fresh toppings.</p>
+                    <div class="card-info">
+                        <span>⭐ 4.8</span>
+                        <span>20-30 min</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            No restaurants found. Try another search.
+        </p>
+    </section>
+</main>
+
+<footer id="about">
+    <h2>CraveCart 🍴</h2>
+    <p>Discover flavours. Enjoy every bite.</p>
+    <p>© 2026 CraveCart. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
